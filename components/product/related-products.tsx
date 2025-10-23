@@ -1,5 +1,6 @@
-import { ProductCard } from "@/components/product-card"
+
 import { featuredProducts } from "@/lib/products"
+import { ProductCard } from "./product-card"
 
 interface RelatedProductsProps {
   currentProductId: string

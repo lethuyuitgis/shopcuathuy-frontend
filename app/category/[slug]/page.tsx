@@ -1,8 +1,9 @@
+import { CategoryBreadcrumb } from "@/components/common/category-breadcrumb"
+import { CategoryFilters } from "@/components/common/category-filters"
+import { CategoryHeader } from "@/components/common/category-header"
+import { ProductGrid } from "@/components/product/product-grid"
 import { Suspense } from "react"
-import { CategoryHeader } from "@/components/category-header"
-import { CategoryFilters } from "@/components/category-filters"
-import { ProductGrid } from "@/components/product-grid"
-import { CategoryBreadcrumb } from "@/components/category-breadcrumb"
+
 
 const categories = {
   "thoi-trang-nam": {

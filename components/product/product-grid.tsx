@@ -1,5 +1,5 @@
-import { ProductCard } from "@/components/product-card"
 import { products } from "@/lib/products"
+import { ProductCard } from "./product-card"
 
 interface ProductGridProps {
   category: string
